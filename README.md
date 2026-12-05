@@ -1,36 +1,70 @@
+<div align="center">
+
 # OctoStrata
 
-**Your development workflow, one workspace.**
+### Your development workflow, one workspace.
 
-OctoStrata is a fast, local-first desktop Git & GitHub client for Windows. Built with Electron, React, and TypeScript, it brings your local repositories, diffs, pull requests, issues, and CI workflows into a single native-grade workspace.
+A fast, local-first desktop **Git & GitHub** client for Windows — bringing your repositories, diffs, pull requests, issues, and CI workflows into a single native-grade workspace.
+
+[![Latest Release](https://img.shields.io/badge/release-v1.0.0-6366f1?style=for-the-badge&logo=github)](https://github.com/Thangapandi-K/octostrata-releases/releases/tag/v1.0.0)
+[![Platform](https://img.shields.io/badge/platform-Windows%20x64-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/Thangapandi-K/octostrata-releases/releases/latest)
+[![Download](https://img.shields.io/badge/Download-OctoStrata--Setup--1.0.0.exe-10b981?style=for-the-badge&logo=windows-terminal)](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)
+
+</div>
 
 ---
 
-## Download
+## Download & Install
 
-- **Latest Release (v1.0.0):** [Download OctoStrata-Setup-1.0.0.exe](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)
-- **All Releases:** [View Releases](https://github.com/Thangapandi-K/octostrata-releases/releases)
+> **Direct Installer:** [**OctoStrata-Setup-1.0.0.exe**](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)  
+> **All Releases:** [View Release History](https://github.com/Thangapandi-K/octostrata-releases/releases)
 
-### System Requirements
-- **OS:** Windows 10 / Windows 11 (x64)
-- **Installer:** NSIS Setup (OctoStrata-Setup-1.0.0.exe) with automatic in-app updates
+| Requirement | Details |
+| :--- | :--- |
+| **Operating System** | Windows 10 / Windows 11 (64-bit) |
+| **Installer Type** | NSIS Setup (.exe) with built-in auto-updater |
+| **Updates** | Check and install updates directly from **Settings** |
 
 ---
 
 ## Features
 
-- **Local Git Cockpit** — Stage and unstage files, inspect changes, commit, amend, switch/create branches, manage stashes, and browse commit history.
-- **Code & Diff Viewer** — Clean file tree navigation, syntax-highlighted code view, and crisp unified/split diffs.
-- **GitHub Pull Requests & Issues** — Review PR diffs, check status and reviews, merge PRs, and browse or manage repository issues without leaving the app.
-- **GitHub Actions** — Monitor workflow runs and inspect job statuses directly from your workspace.
-- **Command Palette (Ctrl+K)** — Jump between repositories, branches, views, and actions with keyboard-first navigation.
-- **Light & Dark Themes** — Carefully tuned semantic themes with high-contrast diff and syntax tokens.
-- **Automatic Updates** — Check for and install new versions directly from **Settings**.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Local Git Cockpit</h3>
+      Stage and unstage files, inspect changes, commit, amend, switch or create branches, manage stashes, and browse commit history with zero friction.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Code & Diff Viewer</h3>
+      Clean file tree navigation, syntax-highlighted code view, and crisp unified/split diffs with tabular line numbers.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Pull Requests & Issues</h3>
+      Review PR diffs, check status and reviews, merge pull requests, and browse or manage repository issues without leaving the app.
+    </td>
+    <td width="50%" valign="top">
+      <h3>GitHub Actions</h3>
+      Monitor workflow runs and inspect job statuses directly from your workspace.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Command Palette (<code>Ctrl+K</code>)</h3>
+      Jump between repositories, branches, views, and actions with keyboard-first navigation.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Light & Dark Themes</h3>
+      Carefully tuned semantic themes with high-contrast diff and syntax tokens.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Links
+## Feedback & Support
 
-- **Source Code:** [Thangapandi-K/octostrata](https://github.com/Thangapandi-K/octostrata)
-- **Releases & Downloads:** [Thangapandi-K/octostrata-releases](https://github.com/Thangapandi-K/octostrata-releases/releases)
-- **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/Thangapandi-K/octostrata/issues)
+Found a bug or have a feature request?  
+**[Open an Issue](https://github.com/Thangapandi-K/octostrata-releases/issues)** in this repository.
