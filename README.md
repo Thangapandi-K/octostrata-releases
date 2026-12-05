@@ -1,19 +1,36 @@
-# OctoStrata Releases
+# OctoStrata
 
-This is the official distribution and download repository for the OctoStrata desktop application.
+**Your development workflow, one workspace.**
 
-## Downloads
+OctoStrata is a fast, local-first desktop Git & GitHub client for Windows. Built with Electron, React, and TypeScript, it brings your local repositories, diffs, pull requests, issues, and CI workflows into a single native-grade workspace.
 
-Downloadable Windows x64 installers and packages will be published under [GitHub Releases](https://github.com/Thangapandi-K/octostrata-releases/releases).
+---
 
-*Note: Initial release builds are currently being prepared. No public downloads are available yet. Please check back when the first release is published.*
+## Download
 
-## Release Notes & Installation
+- **Latest Release (v1.0.0):** [Download OctoStrata-Setup-1.0.0.exe](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)
+- **All Releases:** [View Releases](https://github.com/Thangapandi-K/octostrata-releases/releases)
 
-Detailed release notes, changelogs, system requirements, and installation instructions will accompany each release on the Releases page.
+### System Requirements
+- **OS:** Windows 10 / Windows 11 (x64)
+- **Installer:** NSIS Setup (OctoStrata-Setup-1.0.0.exe) with automatic in-app updates
 
-## Proprietary Software Notice
+---
 
-OctoStrata is proprietary software. All rights reserved.
+## Features
 
-The publication of compiled binary releases and update metadata in this repository does not constitute an open-source release or grant any rights to the underlying application source code.
+- **Local Git Cockpit** — Stage and unstage files, inspect changes, commit, amend, switch/create branches, manage stashes, and browse commit history.
+- **Code & Diff Viewer** — Clean file tree navigation, syntax-highlighted code view, and crisp unified/split diffs.
+- **GitHub Pull Requests & Issues** — Review PR diffs, check status and reviews, merge PRs, and browse or manage repository issues without leaving the app.
+- **GitHub Actions** — Monitor workflow runs and inspect job statuses directly from your workspace.
+- **Command Palette (Ctrl+K)** — Jump between repositories, branches, views, and actions with keyboard-first navigation.
+- **Light & Dark Themes** — Carefully tuned semantic themes with high-contrast diff and syntax tokens.
+- **Automatic Updates** — Check for and install new versions directly from **Settings**.
+
+---
+
+## Links
+
+- **Source Code:** [Thangapandi-K/octostrata](https://github.com/Thangapandi-K/octostrata)
+- **Releases & Downloads:** [Thangapandi-K/octostrata-releases](https://github.com/Thangapandi-K/octostrata-releases/releases)
+- **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/Thangapandi-K/octostrata/issues)
