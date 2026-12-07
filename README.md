@@ -6,9 +6,9 @@
 
 A fast, local-first desktop **Git & GitHub** client for Windows — bringing your repositories, diffs, pull requests, issues, and CI workflows into a single native-grade workspace.
 
-[![Latest Release](https://img.shields.io/badge/release-v1.0.0-6366f1?style=for-the-badge&logo=github)](https://github.com/Thangapandi-K/octostrata-releases/releases/tag/v1.0.0)
+[![Latest Release](https://img.shields.io/badge/release-v2.0.0-6366f1?style=for-the-badge&logo=github)](https://github.com/Thangapandi-K/octostrata-releases/releases/tag/v2.0.0)
 [![Platform](https://img.shields.io/badge/platform-Windows%20x64-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/Thangapandi-K/octostrata-releases/releases/latest)
-[![Download](https://img.shields.io/badge/Download-OctoStrata--Setup--1.0.0.exe-10b981?style=for-the-badge&logo=windows-terminal)](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)
+[![Download](https://img.shields.io/badge/Download-OctoStrata--Setup--2.0.0.exe-10b981?style=for-the-badge&logo=windows-terminal)](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v2.0.0/OctoStrata-Setup-2.0.0.exe)
 
 </div>
 
@@ -16,7 +16,7 @@ A fast, local-first desktop **Git & GitHub** client for Windows — bringing you
 
 ## Download & Install
 
-> **Direct Installer:** [**OctoStrata-Setup-1.0.0.exe**](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v1.0.0/OctoStrata-Setup-1.0.0.exe)  
+> **Direct Installer:** [**OctoStrata-Setup-2.0.0.exe**](https://github.com/Thangapandi-K/octostrata-releases/releases/download/v2.0.0/OctoStrata-Setup-2.0.0.exe)  
 > **All Releases:** [View Release History](https://github.com/Thangapandi-K/octostrata-releases/releases)
 
 | Requirement | Details |
